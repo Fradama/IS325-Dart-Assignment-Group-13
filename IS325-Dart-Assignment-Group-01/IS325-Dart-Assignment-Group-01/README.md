@@ -16,6 +16,7 @@ IS 325: Mobile Application Development, Group Assignment (Dart programs)
 | 4   | Said Imamu Said| 34741/T.2024 |
 | 5   | Roman Eliseus Mittam | 32419/T.2024|
 | 6   | Grolia Stivin Myamba| 34271/T.2024 |
+| 7   | Jovin Jackson Peter | 34559/T.2024 |
 
 ## Repository Structure
 
