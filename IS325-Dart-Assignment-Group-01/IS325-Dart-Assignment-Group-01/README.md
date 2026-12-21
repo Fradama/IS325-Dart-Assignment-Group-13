@@ -32,8 +32,7 @@ IS325-Dart-Assignment-Group-01/
 
 ## Requirements
 
-- [Dart SDK](https://dart.dev/get-dart) (version 3.0 or later), or Flutter (which includes Dart).
-- Alternatively, paste any `main.dart` into [DartPad](https://dartpad.dev). Note that DartPad does not support keyboard input (`dart:io`), so Questions 2, 3 and 4 should be run locally.
+- [Dart SDK](https://dart.dev/get-dart) (version 3.0 or later)
 
 ## How to Run
 
