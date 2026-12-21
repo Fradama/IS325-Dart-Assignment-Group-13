@@ -60,24 +60,3 @@ dart run question_5/main.dart
 | 3 | Uses four functions (`add`, `subtract`, `multiply`, `divide`), each taking two numbers and returning the result. Division by zero is handled. | Two numbers |
 | 4 | Stores ten student names in a `List`, displays them, searches for a name (case-insensitive) and prints the list sorted alphabetically. | A name to search |
 | 5 | Defines a `Student` class (name, registration number, age, course) with a constructor and `displayInfo()` method, then creates and displays five objects. | None |
-
-## Sample Output (Question 1)
-
-```
-========== STUDENT EXAMINATION REPORT ==========
-Name                : Iddy Thomas
-Registration number : IS/2024/001
-Age                 : 22
-------------------------------------------------
-Subject 1 marks     : 78.0
-Subject 2 marks     : 65.0
-Subject 3 marks     : 82.0
-Subject 4 marks     : 59.0
-Subject 5 marks     : 71.0
-------------------------------------------------
-Total marks         : 355.00 / 500
-Average marks       : 71.00
-Grade               : A
-Examination result  : PASS
-================================================
-```
